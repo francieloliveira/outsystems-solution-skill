@@ -8,6 +8,8 @@ do Service Studio.
 
 Repositório: <https://github.com/francieloliveira/outsystems-solution-skill>
 
+Publicação no LinkedIn: <https://lnkd.in/p/dNPHDgP9>
+
 ![Card da os-solution: Dependências em ordem. Publicação sob controle.](assets/os-solution-linkedin.png)
 
 ## O que a skill faz
