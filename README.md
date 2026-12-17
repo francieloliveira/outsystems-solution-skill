@@ -8,6 +8,8 @@ do Service Studio.
 
 Repositório: <https://github.com/francieloliveira/outsystems-solution-skill>
 
+![Card da os-solution: Dependências em ordem. Publicação sob controle.](assets/os-solution-linkedin.png)
+
 ## O que a skill faz
 
 - começa sempre em modo somente leitura;
